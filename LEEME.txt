@@ -1,0 +1,31 @@
+IK - CODIGO FUENTE COMPLETO ACTUALIZADO
+
+Sitio estatico HTML, CSS, JavaScript, SVG e imagenes. No requiere npm.
+Incluye retratos corregidos, tres QR de WhatsApp y tres enlaces de LinkedIn.
+
+VISTA RAPIDA
+Abrir dist/index.html o servir la carpeta dist con un servidor HTTP estatico.
+Ejemplo: python -m http.server 8000 --directory dist
+
+EDICION
+- Textos del equipo y enlaces: staff-section.html.
+- Fichas y supuestos del simulador: properties-data.json.
+- Plantilla de las fichas: detail-template.html.
+- Galeria y calculadora: dist/detail.js.
+- Estilos del equipo: dist/staff.css.
+- Otros estilos: dist/style.css, refresh.css, properties.css y details.css.
+- Logo: dist/logo.svg.
+- Imagenes y QR: dist/images/staff.
+
+DESPUES DE EDITAR
+Ejecutar desde esta carpeta: python build_staff.py
+Este comando actualiza el equipo, regenera las fichas y versiona los archivos CSS y JavaScript.
+Los archivos con nombres como staff.abc123def0.css son copias generadas: editar los originales sin el codigo de version y regenerar.
+
+Los generadores principales usan Python estandar. make_map.py regenera la cartografia desde world.geojson.
+add_staff_contacts.py requiere ReportLab y es un generador auxiliar: los QR ya estan incluidos.
+No ejecutar los scripts auxiliares de cambios anteriores para una edicion normal; usar build_staff.py.
+
+ALOJAMIENTO
+Subir el contenido de dist a cualquier alojamiento de sitios estaticos.
+No se incluyen credenciales, Git ni configuracion privada de alojamiento.

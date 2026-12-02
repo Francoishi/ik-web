@@ -1,0 +1,215 @@
+[
+  {
+    "id": "hotel",
+    "name": "Hotel boutique",
+    "subtitle": "El placer de llegar, bajar el ritmo y sentirse bien recibido.",
+    "category": "HOTELERÍA",
+    "built": 650,
+    "land": 1800,
+    "capacity": 24,
+    "units": 10,
+    "unitName": "suites",
+    "bathrooms": 12,
+    "parking": 8,
+    "investment": 950000,
+    "rate": 110,
+    "occupancy": 55,
+    "expenses": 50,
+    "reserve": 5,
+    "photos": [
+      [
+        "hotel.jpg",
+        "Arquitectura y terraza junto a la piscina"
+      ],
+      [
+        "suite.jpg",
+        "Referencia de suite con materiales cálidos"
+      ],
+      [
+        "terrace.jpg",
+        "Referencia de espacios comunes y piscina"
+      ]
+    ],
+    "intro": "Diez suites, una terraza junto al agua y espacios de encuentro dan forma a este concepto de hotel boutique para Panamá. Una propuesta pensada para viajeros que valoran la intimidad, los detalles y un lugar donde alternar momentos de descanso con experiencias compartidas. Como concepto inmobiliario, reúne alojamiento y áreas comunes dentro de una operación de escala cercana.",
+    "amenities": [
+      "10 suites con baño privado",
+      "Piscina y terraza de descanso",
+      "Recepción y sala de estar",
+      "Área de desayuno y cocina de servicio",
+      "Jardines y circulación exterior",
+      "8 plazas de estacionamiento"
+    ],
+    "benefits": [
+      [
+        "Activo y operación",
+        "La compra del inmueble y su explotación turística son dos componentes que deben estudiarse por separado."
+      ],
+      [
+        "Varias unidades de ingreso",
+        "Diez suites permiten distribuir las reservas entre distintas unidades. Esto no elimina el riesgo de vacancia."
+      ],
+      [
+        "Servicios complementarios",
+        "Desayunos y experiencias podrían ampliar la propuesta. No se incluyen ingresos de esos servicios en la simulación."
+      ]
+    ],
+    "country": "Panamá",
+    "wellbeingTitle": "Una estancia para volver a tu ritmo.",
+    "wellbeing": [
+      [
+        "Espacio para la pausa",
+        "Imaginate una mañana sin apuro, un libro en la terraza y un rincón propio al terminar el día. La propuesta invita a dejar tiempo libre entre una experiencia y la siguiente."
+      ],
+      [
+        "Movimiento a tu manera",
+        "Piscina, jardines y zonas exteriores forman parte del concepto para alternar descanso con movimiento suave. Caminar o disfrutar del agua serían opciones de la estancia, según las instalaciones y condiciones que se verifiquen."
+      ],
+      [
+        "La calidez de compartir",
+        "Una mesa de desayuno y áreas de estar ofrecen un marco para conversar, compartir planes y disfrutar de la compañía sin renunciar a la privacidad de la suite."
+      ]
+    ]
+  },
+  {
+    "id": "resort",
+    "name": "Complejo vacacional",
+    "subtitle": "Palmeras, agua y tiempo para disfrutar lo que importa.",
+    "category": "VILLAS & BIENESTAR",
+    "built": 520,
+    "land": 2400,
+    "capacity": 24,
+    "units": 6,
+    "unitName": "villas",
+    "bathrooms": 8,
+    "parking": 10,
+    "investment": 690000,
+    "rate": 120,
+    "occupancy": 55,
+    "expenses": 45,
+    "reserve": 5,
+    "photos": [
+      [
+        "resort.jpg",
+        "Referencia de bungalows y piscina tropical"
+      ],
+      [
+        "pool.jpg",
+        "Referencia de piscina y áreas de descanso"
+      ],
+      [
+        "room.jpg",
+        "Referencia de dormitorio abierto al exterior"
+      ]
+    ],
+    "intro": "Este concepto para Cuba propone seis villas y espacios compartidos donde el descanso ocupa el centro de la experiencia. Pensado para familias y pequeños grupos, combina la independencia de cada alojamiento con la posibilidad de reunirse junto a la piscina, recorrer jardines y disfrutar días sin una agenda apurada.",
+    "amenities": [
+      "6 villas para hasta 4 huéspedes cada una",
+      "Dormitorio y zona de estar por villa",
+      "Piscina compartida y solárium",
+      "Jardines y espacios de encuentro",
+      "Recepción y servicios",
+      "10 plazas de estacionamiento"
+    ],
+    "benefits": [
+      [
+        "Flexibilidad de estancias",
+        "Las villas podrían alquilarse por separado o como conjunto para grupos, sujeto a demanda y operación."
+      ],
+      [
+        "Propuesta para familias",
+        "La capacidad de cuatro personas por villa permite explorar distintos perfiles y duración de reservas."
+      ],
+      [
+        "Servicios compartidos",
+        "Piscina, jardines y recepción se concentran en espacios comunes. Los costes reales requieren presupuestos y estudio operativo."
+      ]
+    ],
+    "country": "Cuba",
+    "wellbeingTitle": "El descanso también se vive afuera.",
+    "wellbeing": [
+      [
+        "Cambiar de escenario",
+        "La propuesta invita a dejar atrás la rutina por unos días y abrir espacio a conversaciones, lectura y momentos tranquilos. Un entorno para elegir qué hacer y, también, cuándo no hacer nada."
+      ],
+      [
+        "Disfrutar del movimiento",
+        "Los espacios exteriores y la piscina del concepto permiten imaginar jornadas que alternen tiempo de descanso y actividad recreativa. La experiencia se adaptaría a las preferencias y posibilidades de cada huésped."
+      ],
+      [
+        "Tiempo de calidad en compañía",
+        "Villas con espacio propio y áreas comunes para encontrarse: una combinación pensada para quienes quieren viajar juntos y conservar momentos de intimidad."
+      ]
+    ]
+  },
+  {
+    "id": "lodge",
+    "name": "Lodge en naturaleza",
+    "subtitle": "El bosque como paisaje. La calma como plan.",
+    "category": "CABAÑAS & NATURALEZA",
+    "built": 320,
+    "land": 6000,
+    "capacity": 16,
+    "units": 8,
+    "unitName": "cabañas",
+    "bathrooms": 9,
+    "parking": 8,
+    "investment": 520000,
+    "rate": 75,
+    "occupancy": 45,
+    "expenses": 50,
+    "reserve": 5,
+    "photos": [
+      [
+        "lodge.jpg",
+        "Referencia de cabaña integrada en el bosque"
+      ],
+      [
+        "room.jpg",
+        "Referencia de dormitorio abierto al entorno"
+      ],
+      [
+        "suite.jpg",
+        "Referencia de interior para una estancia de descanso"
+      ]
+    ],
+    "intro": "Ocho cabañas para dos huéspedes dan forma a este concepto para Paraguay: un refugio de pequeña escala donde el paisaje sería parte de la estancia, desde el primer café hasta la última conversación del día. La propuesta combina privacidad, espacios comunes y recorridos al aire libre para escapadas que invitan a vivir con menos prisa.",
+    "amenities": [
+      "8 cabañas para 2 huéspedes cada una",
+      "Baño privado por cabaña",
+      "Salón común y espacio de desayuno",
+      "Senderos y áreas de descanso propuestas",
+      "Zona de servicios y almacenamiento",
+      "8 plazas de estacionamiento"
+    ],
+    "benefits": [
+      [
+        "Escala modular",
+        "Las unidades separadas permiten pensar una operación por cabaña. Ampliaciones dependen de permisos, terreno y servicios."
+      ],
+      [
+        "Experiencia diferenciada",
+        "El contacto con el entorno puede diferenciar una propuesta de estancia. No supone demanda ni ocupación aseguradas."
+      ],
+      [
+        "Experiencias locales",
+        "Paseos y actividades podrían complementar el alojamiento. No se asignan ingresos a esas actividades en el cálculo."
+      ]
+    ],
+    "country": "Paraguay",
+    "wellbeingTitle": "Un refugio para bajar el volumen cotidiano.",
+    "wellbeing": [
+      [
+        "Atención a lo simple",
+        "Hojas, luz entre los árboles y un lugar donde sentarse a mirar. La experiencia propuesta invita a hacer una pausa de pantallas y tareas para dedicar tiempo al entorno y al descanso."
+      ],
+      [
+        "Caminar sin apuro",
+        "Los senderos del concepto ofrecen una oportunidad para incorporar paseos y movimiento suave a la estancia. Su accesibilidad, trazado y seguridad deberán verificarse en el inmueble que se incorpore."
+      ],
+      [
+        "Privacidad y encuentro",
+        "Cabañas independientes para momentos de intimidad y un salón común para compartir. El concepto busca dar lugar tanto a la desconexión personal como al tiempo en pareja o con otras personas."
+      ]
+    ]
+  }
+]
